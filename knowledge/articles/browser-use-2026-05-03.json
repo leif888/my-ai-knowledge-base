@@ -1,0 +1,24 @@
+{
+  "id": "browser-use-2026-05-03",
+  "title": "Browser Use",
+  "category": "ai-tool",
+  "tags": ["ai-agent", "browser-automation", "playwright", "web-scraping", "llm", "python", "rpa"],
+  "source": "github-trending",
+  "source_url": "https://github.com/browser-use/browser-use",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 91792,
+    "language": "Python",
+    "rank": 10
+  },
+  "summary": "专为AI Agent设计的浏览器操控中间层，基于Playwright封装了LLM友好的网页交互API(语义化元素定位、多模态页面感知)，让AI Agent能像人类一样浏览网页、填写表单、提取数据。解决了传统Web自动化工具(XPath/Selector)对LLM不友好的问题，目标用户是构建Web交互Agent的自动化开发者和RPA工程师。",
+  "highlights": [
+    "LLM原生语义定位：用自然语言描述目标元素(browser.click('登录按钮'))替代脆弱的XPath/CSS选择器，AI友好且抗页面变更",
+    "视觉+DOM双模态感知：同时提供页面截图(vision)和可访问性树(accessibility tree)给LLM，结合视觉和结构化双重信息",
+    "Playwright性能底座：基于微软Playwright的跨浏览器内核(Chromium/Firefox/WebKit)，自动等待、自动重试保证可靠性",
+    "Agent行为抽象：封装了goto/click/type/extract/screenshot等高层操作，屏蔽了底层等待/超时/弹窗等复杂处理",
+    "典型用例模板：内置表单自动填写、数据批量抓取、电商比价、社交媒体发布等开箱即用的自动化Agent模板"
+  ],
+  "rating": 8,
+  "rating_reason": "在'AI Agent与Web交互'这个关键瓶颈上提供了优雅的解决方案——用语义化替代XPath是真正的范式创新。91k stars和Playwright生态的强力支撑保证了项目的生命力。扣分点在于对复杂的单页应用(SPA)和反爬场景仍有力不从心的情况。综合评定8分(切中刚需痛点的精准工具)。"
+}

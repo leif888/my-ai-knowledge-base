@@ -1,0 +1,24 @@
+{
+  "id": "ollama-2026-05-03",
+  "title": "Ollama",
+  "category": "ai-tool",
+  "tags": ["llm", "local-deployment", "model-runner", "go", "deepseek", "openai-api", "self-hosted"],
+  "source": "github-trending",
+  "source_url": "https://github.com/ollama/ollama",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 170602,
+    "language": "Go",
+    "rank": 3
+  },
+  "summary": "被誉为'LLM界的Docker'的本地大模型运行工具，通过一条命令即可在个人设备上启动Kimi-K2.5、GLM-5、DeepSeek、Qwen等数十种开源模型，并提供标准REST API供应用调用。解决了本地运行LLM的技术门槛问题，目标用户是重视数据主权、需要在私密环境下使用AI的个人开发者和中小企业。",
+  "highlights": [
+    "极简一键部署：`ollama run <model>`一条命令即可在本地启动任意支持的LLM，自动处理模型下载和环境配置",
+    "国产模型深度支持：首批支持Kimi-K2.5、GLM-5、MiniMax等国产旗舰模型的本地部署工具，契合中国开发者需求",
+    "Modelfile定制机制：类似Dockerfile的Modelfile格式，支持自定义Prompt模板、参数配置和模型微调后打包分发",
+    "标准化API接口：内置兼容OpenAI格式的REST API，可无缝替代OpenAI endpoint，零代码迁移",
+    "Go语言轻量高效：纯Go编写，单二进制部署，内存占用低，支持CPU/GPU混合推理和Apple Silicon原生加速"
+  ],
+  "rating": 9,
+  "rating_reason": "虽然技术创新性一般(本质是模型运行器)，但工程实用性和用户体验达到极高水平，170k stars证明其已成为本地LLM部署的事实标准。对国产模型的优先支持和对OpenAI API的兼容设计极大拓展了应用场景。综合评定9分(工程实现的典范)。"
+}

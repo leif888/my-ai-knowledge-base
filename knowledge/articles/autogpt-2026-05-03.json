@@ -1,0 +1,24 @@
+{
+  "id": "autogpt-2026-05-03",
+  "title": "AutoGPT",
+  "category": "ai-tool",
+  "tags": ["ai-agent", "autonomous-agent", "agent-builder", "workflow-orchestration", "python", "llm", "openai"],
+  "source": "github-trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 183946,
+    "language": "Python",
+    "rank": 1
+  },
+  "summary": "AutoGPT是引爆自主AI Agent概念的开源先驱，现已从单体Agent演进为涵盖低代码Agent构建器、可视化工作流编排、Agent市场和基准测试的全栈平台。解决了从AI原型到生产部署的断层问题，目标用户是需要构建复杂自动化工作流的AI工程师和企业团队。",
+  "highlights": [
+    "模块化Agent Builder：低代码拖拽式界面，通过积木式连接Block即可创建复杂工作流，同时保留Figma风格的布局灵活性",
+    "Agent Protocol标准化：基于AI Engineer Foundation的开放协议，实现Agent与前端、基准测试之间的标准化通信",
+    "一体化工具链：内置Forge开发工具包、agbenchmark性能基准测试、Frontend交互界面和CLI命令行，覆盖Agent全生命周期",
+    "生产级部署选项：支持自托管Docker部署和云托管Beta(Closed Beta)，从开发到生产无缝过渡",
+    "开箱即用Agent模板：内置视频生成(Reddit热点→短视频)、社交媒体运营(YouTube转录→金句提取)等实用Agent样例"
+  ],
+  "rating": 8,
+  "rating_reason": "作为自主Agent领域的开创性项目(183k stars)持续引领方向，平台化转型(Agent Builder+Marketplace+Benchmark)大幅提升了生产可用性。不足在于Classic版与Platform版的分裂导致学习路径混乱，且Polyform Shield License限制了部分商业使用。综合技术影响力与社区生态，给予8分(生态广度优秀但工程复杂度偏高)。"
+}

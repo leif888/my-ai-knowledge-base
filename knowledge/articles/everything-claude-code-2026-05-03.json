@@ -1,0 +1,24 @@
+{
+  "id": "everything-claude-code-2026-05-03",
+  "title": "Everything Claude Code",
+  "category": "ai-tool",
+  "tags": ["ai-agent", "agent-harness", "claude-code", "developer-tools", "self-learning", "mcp", "javascript"],
+  "source": "github-trending",
+  "source_url": "https://github.com/affaan-m/everything-claude-code",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 172357,
+    "language": "JavaScript",
+    "rank": 2
+  },
+  "summary": "一套完整的AI Agent harness性能优化系统，为Claude Code/Codex/Cursor/OpenCode等主流AI编程工具提供48个专业子Agent、182个技能模块和闭环自学习能力，将AI编程助手从'聊天工具'升级为可支撑复杂项目的工程系统。目标用户是追求极致AI编程效率的全栈开发者和技术团队。",
+  "highlights": [
+    "闭环自学习架构：Agent从使用经验中自动提取模式创建新技能，技能在使用过程中持续自我优化，形成真正'越用越强'的正反馈循环",
+    "跨Harness兼容：一套配置同时适配Claude Code、Codex、Cursor、OpenCode、Gemini五种AI编程工具，12+语言生态覆盖",
+    "AgentShield安全系统：内嵌1282条测试、102条安全规则的安全扫描引擎，可在Agent操作前进行安全审查和沙箱隔离",
+    "多模型并行编排：通过PM2工作流引擎实现多Agent、多模型的任务分解与并行执行，支持前后端分离的复杂项目",
+    "桌面仪表盘GUI：基于Tkinter的跨平台可视化仪表盘，提供Agent/技能/命令/规则的搜索浏览和暗色/亮色主题切换"
+  ],
+  "rating": 9,
+  "rating_reason": "技术架构极为前沿(闭环自学习+跨平台+安全内建)，172k stars和170+贡献者证明社区高度活跃。Anthropic Hackathon冠军背景和10个月的密集实战打磨保证了实用性。扣分点在于安装路径复杂(plugin/手动/CLI三种方式容易冲突)，且对Claude生态强依赖在更通用场景下价值递减。综合评定9分。"
+}

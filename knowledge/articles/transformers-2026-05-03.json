@@ -1,0 +1,24 @@
+{
+  "id": "transformers-2026-05-03",
+  "title": "HuggingFace Transformers",
+  "category": "ai-tool",
+  "tags": ["deep-learning", "nlp", "pytorch", "transformer", "machine-learning", "model-framework", "python", "vlm"],
+  "source": "github-trending",
+  "source_url": "https://github.com/huggingface/transformers",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 160199,
+    "language": "Python",
+    "rank": 4
+  },
+  "summary": "深度学习领域不可或缺的基础设施级模型框架，为NLP、计算机视觉、语音和多模态领域的数千个预训练模型提供统一的加载、推理、微调和部署API。解决了不同模型架构难以统一使用的问题，目标用户覆盖从AI研究者到工业级ML工程师的全光谱人群。",
+  "highlights": [
+    "统一模型抽象：将BERT/GPT/T5/LLaMA/ViT/Whisper等数千个异构模型统一为AutoModel/AutoTokenizer标准化接口",
+    "Pipeline零代码推理：通过Pipeline API实现一行代码完成文本分类、翻译、摘要、图像识别等复杂推理任务",
+    "多后端兼容：同时支持PyTorch、TensorFlow、JAX三大深度学习框架，模型可跨框架无缝迁移",
+    "与HuggingFace Hub深度集成：直接通过模型名称字符串从Hub自动下载和缓存模型，共享全球最大的预训练模型库",
+    "训练推理双模式：既支持快速推理(mode='eval')也支持全参数微调、LoRA/QLoRA高效微调等训练模式"
+  ],
+  "rating": 10,
+  "rating_reason": "AI/ML领域无可争议的基础设施级项目。160k stars、全行业采用、学术论文引用数万次——这些指标共同证明其不可替代性。技术创新性上，它将Transformer架构的碎片化生态统一为标准化API，从根本上改变了ML开发范式。综合评定满分10分(整个AI行业的基石项目)。"
+}

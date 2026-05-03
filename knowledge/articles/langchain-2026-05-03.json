@@ -1,0 +1,24 @@
+{
+  "id": "langchain-2026-05-03",
+  "title": "LangChain",
+  "category": "ai-tool",
+  "tags": ["llm-framework", "agent", "rag", "python", "langgraph", "chain", "openai"],
+  "source": "github-trending",
+  "source_url": "https://github.com/langchain-ai/langchain",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 135665,
+    "language": "Python",
+    "rank": 7
+  },
+  "summary": "当前最主流的LLM应用开发框架，通过标准化的Chain/Agent/Tool/RAG抽象将LLM能力模块化为可组合的构建块，为复杂AI应用提供了'乐高式'的开发范式。解决了LLM应用开发中的模块复用和流程编排问题，目标用户是需要构建生产级LLM应用的Python/TypeScript开发者。",
+  "highlights": [
+    "LCEL声明式语言：LangChain Expression Language支持用管道符`|`声明式串联Prompt→LLM→Output Parser，代码量减少50%以上",
+    "LangGraph有状态Agent：基于有向图(DAG)的状态机引擎，支持复杂Agent的多步推理、条件分支和人工干预(Human-in-the-Loop)",
+    "全链路RAG管道：内置60+种文档加载器、10+种分割策略、多种Embedding和向量数据库集成，覆盖RAG全生命周期",
+    "第三方集成生态：官方维护100+种LLM/向量库/工具/数据源的集成适配器(Integrations)，社区贡献数倍于此",
+    "LangSmith可观测性：配套的调试、测试、监控平台，支持Token消耗追踪、链路回溯和A/B实验评估"
+  ],
+  "rating": 8,
+  "rating_reason": "作为LLM应用开发范式的开创者和定义者，LangChain在架构抽象和生态系统上具有先发优势和深厚积累(135k stars)。LCEL和LangGraph的推出解决了早期'过度抽象'的批评。扣分点在于学习曲线仍然陡峭、版本迭代快导致向后兼容性问题频发。综合评定8分(生态王者但工程复杂度仍待优化)。"
+}

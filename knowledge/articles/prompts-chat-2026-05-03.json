@@ -1,0 +1,24 @@
+{
+  "id": "prompts-chat-2026-05-03",
+  "title": "prompts.chat",
+  "category": "ai-tool",
+  "tags": ["prompt-engineering", "prompts", "chatgpt", "claude", "llm", "self-hosted", "community"],
+  "source": "github-trending",
+  "source_url": "https://github.com/f/prompts.chat",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 161430,
+    "language": "HTML",
+    "rank": 5
+  },
+  "summary": "社区驱动的Prompt共享与发现平台(前身Awesome ChatGPT Prompts)，汇集了从创意写作到代码生成、从商业分析到教育辅导的各领域高质量提示词模板。支持完全私有化自托管部署，解决了高效Prompt的获取和沉淀问题，目标用户是所有需要高质量Prompt的AI使用者。",
+  "highlights": [
+    "社区众包质量：161k stars和全球贡献者持续贡献和评审Prompt，形成了经实战验证的高质量提示词库",
+    "完全私有化部署：开源自托管架构确保企业用户的Prompt数据和交互记录完全不外泄，适合合规敏感场景",
+    "跨模型兼容：Prompt设计不绑定特定模型(GPT/Claude/LLaMA均可使用)，通用性强",
+    "分类检索体系：按用途(写作/编程/分析/教育等)和角色(教练/顾问/导师等)结构化组织，快速定位所需Prompt",
+    "零学习成本：纯HTML界面和Markdown格式的Prompt模板，无需安装任何工具即可使用"
+  ],
+  "rating": 7,
+  "rating_reason": "技术创新性较低(本质是高质量的Prompt集合+展示平台)，但其解决了Prompt Engineering领域'从哪找到好Prompt'的核心痛点。161k stars说明社区对此类资源的旺盛需求。短板在于Prompt质量管理依赖社区自治、缺乏自动化评测机制。综合评定7分(定位精准但深度有限)。"
+}

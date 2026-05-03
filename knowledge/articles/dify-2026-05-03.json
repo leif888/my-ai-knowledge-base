@@ -1,0 +1,24 @@
+{
+  "id": "dify-2026-05-03",
+  "title": "Dify",
+  "category": "ai-tool",
+  "tags": ["agentic-framework", "workflow", "rag", "llm", "mcp", "low-code", "typescript"],
+  "source": "github-trending",
+  "source_url": "https://github.com/langgenius/dify",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 139939,
+    "language": "TypeScript",
+    "rank": 6
+  },
+  "summary": "生产就绪的AI应用可视化开发平台，通过拖拽式工作流编排将LLM、RAG知识库、Agent决策和工具调用串联为完整的AI应用，将开发门槛从编码级降低到画布级。解决了AI应用开发周期长、技术门槛高的问题，目标用户是希望快速构建和迭代AI应用的业务团队和全栈开发者。",
+  "highlights": [
+    "可视化工作流编排(Orchestration)：拖拽式画布支持条件分支、循环迭代、并行执行等复杂控制流，所见即所得",
+    "完整RAG引擎：内置文档上传→段落分割→向量化→语义检索→上下文注入的全链路RAG管道，支持多种向量数据库",
+    "MCP协议集成：通过MCP(Model Context Protocol)标准化接口，可连接任意符合协议的第三方工具和API扩展Agent能力",
+    "Agent策略引擎：支持ReAct、Function Calling等多种Agent推理策略，可视化配置工具集和决策逻辑",
+    "企业级运维能力：内置对话日志、性能监控、负载均衡、多租户管理，满足生产环境的可观测性和安全性需求"
+  ],
+  "rating": 8,
+  "rating_reason": "在AI应用低代码/无代码赛道中定位精准且执行到位，139k stars证明市场对'降低AI开发门槛'的强烈需求。技术架构上LLM+RAG+Agent+MCP的整合设计具有前瞻性。扣分点在于深度定制场景下的灵活性受限于可视化框架，且与LangChain生态存在部分功能重叠。综合评定8分。"
+}

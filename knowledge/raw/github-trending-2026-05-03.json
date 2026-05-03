@@ -1,0 +1,128 @@
+{
+  "date": "2026-05-03",
+  "period": "weekly",
+  "source": "GitHub Trending (via GitHub Search API, pushed:>2026-04-27, sorted by stars)",
+  "note": "stars_period is unavailable from the search API; figures represent total stars. All repos were actively pushed this week.",
+  "projects": [
+    {
+      "rank": 1,
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description_en": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "description_zh": "AutoGPT 致力于让人人都能使用和构建 AI。提供工具，让你专注于真正重要的事情。目前最知名的自主 AI Agent 框架之一。",
+      "stars": 183946,
+      "stars_period": null,
+      "language": "Python",
+      "topics": ["agentic-ai", "agents", "ai", "artificial-intelligence", "autonomous-agents", "claude", "gpt", "llm", "openai", "python"],
+      "pushed_at": "2026-05-02T23:36:34Z"
+    },
+    {
+      "rank": 2,
+      "name": "affaan-m/everything-claude-code",
+      "url": "https://github.com/affaan-m/everything-claude-code",
+      "description_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "description_zh": "Agent 性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全和研究优先的开发体验。",
+      "stars": 172357,
+      "stars_period": null,
+      "language": "JavaScript",
+      "topics": ["ai-agents", "anthropic", "claude", "claude-code", "developer-tools", "llm", "mcp", "productivity"],
+      "pushed_at": "2026-05-03T04:53:48Z"
+    },
+    {
+      "rank": 3,
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description_en": "Get up and running with Kimi-K2.5, GLM-5, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "description_zh": "轻松本地运行 Kimi-K2.5、GLM-5、DeepSeek、Qwen、Gemma 等大语言模型。最流行的本地 LLM 部署工具。",
+      "stars": 170602,
+      "stars_period": null,
+      "language": "Go",
+      "topics": ["deepseek", "gemma", "glm", "go", "golang", "llama", "llm", "minimax", "mistral", "ollama", "qwen"],
+      "pushed_at": "2026-05-03T03:46:36Z"
+    },
+    {
+      "rank": 4,
+      "name": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "description_en": "Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "description_zh": "Hugging Face Transformers：为文本、视觉、音频和多模态领域最先进的机器学习模型提供模型定义框架，支持推理和训练。",
+      "stars": 160199,
+      "stars_period": null,
+      "language": "Python",
+      "topics": ["deep-learning", "llm", "machine-learning", "natural-language-processing", "nlp", "pytorch", "transformer", "vlm"],
+      "pushed_at": "2026-05-02T22:37:53Z"
+    },
+    {
+      "rank": 5,
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description_en": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "description_zh": "原名 Awesome ChatGPT Prompts。社区驱动的提示词分享与收集平台，免费开源，支持完全私有化部署。",
+      "stars": 161430,
+      "stars_period": null,
+      "language": "HTML",
+      "topics": ["ai", "chatgpt", "chatgpt-prompts", "claude", "gpt", "llm", "prompt-engineering", "prompts", "openai"],
+      "pushed_at": "2026-05-03T04:22:48Z"
+    },
+    {
+      "rank": 6,
+      "name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description_en": "Production-ready platform for agentic workflow development.",
+      "description_zh": "生产就绪的 Agentic 工作流开发平台。支持可视化编排 AI 工作流，集成 LLM、RAG、Agent 等能力。",
+      "stars": 139939,
+      "stars_period": null,
+      "language": "TypeScript",
+      "topics": ["agent", "agentic-ai", "agentic-framework", "agentic-workflow", "ai", "llm", "mcp", "openai", "rag", "workflow"],
+      "pushed_at": "2026-05-02T17:58:20Z"
+    },
+    {
+      "rank": 7,
+      "name": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "description_en": "The agent engineering platform.",
+      "description_zh": "Agent 工程平台。最流行的 LLM 应用开发框架，支持构建 RAG、Agent、多智能体等复杂 AI 应用。",
+      "stars": 135665,
+      "stars_period": null,
+      "language": "Python",
+      "topics": ["agents", "ai", "ai-agents", "anthropic", "chatgpt", "framework", "gemini", "langchain", "llm", "openai", "python", "rag"],
+      "pushed_at": "2026-05-03T08:35:25Z"
+    },
+    {
+      "rank": 8,
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description_en": "The agent that grows with you.",
+      "description_zh": "与你共同成长的 AI Agent。由 Nous Research 推出的智能代理框架，支持 Claude、OpenAI 等多种后端。",
+      "stars": 130415,
+      "stars_period": null,
+      "language": "Python",
+      "topics": ["ai", "ai-agent", "ai-agents", "anthropic", "claude", "claude-code", "hermes", "llm", "nous-research", "openai"],
+      "pushed_at": "2026-05-03T11:30:34Z"
+    },
+    {
+      "rank": 9,
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description_en": "100+ AI Agent & RAG apps you can actually run — clone, customize, ship.",
+      "description_zh": "100+ 可直接运行的 AI Agent 和 RAG 应用合集。克隆、定制、部署，一步到位。",
+      "stars": 108508,
+      "stars_period": null,
+      "language": "Python",
+      "topics": ["agents", "llms", "python", "rag"],
+      "pushed_at": "2026-05-03T07:06:26Z"
+    },
+    {
+      "rank": 10,
+      "name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description_en": "Make websites accessible for AI agents. Automate tasks online with ease.",
+      "description_zh": "让 AI Agent 能够操控浏览器。轻松实现在线任务自动化，是 AI Agent 与 Web 交互的桥梁。",
+      "stars": 91792,
+      "stars_period": null,
+      "language": "Python",
+      "topics": ["ai-agents", "ai-tools", "browser-automation", "browser-use", "llm", "playwright", "python"],
+      "pushed_at": "2026-05-03T02:02:20Z"
+    }
+  ]
+}

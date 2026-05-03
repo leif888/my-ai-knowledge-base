@@ -1,0 +1,24 @@
+{
+  "id": "hermes-agent-2026-05-03",
+  "title": "Hermes Agent",
+  "category": "ai-tool",
+  "tags": ["ai-agent", "self-learning", "multi-platform", "personal-assistant", "python", "claude", "openai"],
+  "source": "github-trending",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 130415,
+    "language": "Python",
+    "rank": 8
+  },
+  "summary": "Nous Research打造的具有真正'自我成长'能力的AI个人助理Agent，支持从Telegram到CLI的全平台交互，能自主从对话经验中创建新技能并在使用中持续优化，实现了从工具到伙伴的Agent范式进化。解决了AI Agent缺乏持续学习和跨会话记忆的痛点，目标用户是需要一个越用越懂你的AI伴侣的个人用户和极客。",
+  "highlights": [
+    "闭环自学习循环：Agent自动从复杂任务中提取模式创建新技能，技能在使用中自我优化，支撑'越用越强'的核心体验",
+    "全平台无缝覆盖：单一Gateway进程同时桥接Telegram、Discord、Slack、WhatsApp、Signal和CLI，跨平台对话连续性",
+    "极限低成本部署：支持$5 VPS运行、Daytona/Modal Serverless(空闲时近乎零成本)、甚至Android Termux手机运行",
+    "内置Cron自动化：用自然语言描述定时任务(每日报告/夜间备份/周度审计)，Agent自主规划并执行",
+    "模型无锁定设计：支持Nous Portal/OpenRouter(200+模型)/NVIDIA NIM/小米MiMo/z.ai GLM/Kimi等任意后端，一键切换"
+  ],
+  "rating": 9,
+  "rating_reason": "在Agent自学习和多平台交互两个维度上实现了真正的技术突破，130k stars的快速增长(从OpenClaw分支后独立爆发)印证了市场认可。$5 VPS即可运行和个人助手定位与AutoGPT的企业级定位形成差异化互补。扣分点在于依赖Nous Research自有生态(如Honcho用户建模)，跨生态迁移成本高。综合评定9分。"
+}

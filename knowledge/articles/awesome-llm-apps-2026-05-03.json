@@ -1,0 +1,24 @@
+{
+  "id": "awesome-llm-apps-2026-05-03",
+  "title": "Awesome LLM Apps",
+  "category": "ai-tool",
+  "tags": ["ai-templates", "agent", "rag", "llm", "python", "starter-kits", "reference-code"],
+  "source": "github-trending",
+  "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "fetched_at": "2026-05-03",
+  "meta": {
+    "stars": 108508,
+    "language": "Python",
+    "rank": 9
+  },
+  "summary": "一个精心整理的AI应用脚手架合集，提供100+个可直接运行的Agent和RAG应用模板，覆盖代码助手、研究代理、投资分析、客服机器人等高频场景。解决了开发者'知道AI能做什么但不知道怎么做'的起步困境，目标用户是需要快速原型和实战参考的AI应用开发者。",
+  "highlights": [
+    "100+开箱即用模板：涵盖Agent、RAG、多模态、数据分析、自动化等主流AI应用场景的完整代码实现",
+    "克隆即运行的极简体验：每个模板独立目录，包含完整依赖配置和README，`git clone`后`pip install -r requirements.txt`即可运行",
+    "实战导向代码质量：模板源自真实项目简化而来，代码风格一致、注释清晰，可直接作为生产代码的起点",
+    "多框架覆盖：示例覆盖LangChain、LlamaIndex、CrewAI、AutoGen等主流Agent框架，便于横向对比选型",
+    "持续更新机制：紧跟LLM工具链演进(GPT-5/Claude 4发布后快速更新对应示例)，保持时效性"
+  ],
+  "rating": 7,
+  "rating_reason": "技术创新性低(模板合集)，但作为AI应用开发的'食谱书'，其实用价值和学习参考价值极高。108k stars证明市场对高质量实战代码的旺盛需求。短板在于模板深度有限(多为Demo级别)、缺乏生产级最佳实践指引。综合评定7分(优秀的入门和参考资源)。"
+}
